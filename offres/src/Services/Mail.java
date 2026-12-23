@@ -30,8 +30,8 @@ public class Mail {
     properties.put("mail.smtp.ssl.protocols", "TLSv1.2");
     properties.put("mail.smtp.starttls.enable", "true");
         
-        String myAccountEmail="user@example.com";
-        String password="REMOVED";
+        String myAccountEmail="YOUR_MAIL_USER";
+        String password="YOUR_MAIL_PASSWORD";
         Session session = Session.getInstance(properties, new Authenticator() {
             @Override
             protected PasswordAuthentication getPasswordAuthentication() {
